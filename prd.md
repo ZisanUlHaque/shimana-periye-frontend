@@ -1,7 +1,6 @@
 # PUB GradPath — Product Requirements Document (PRD)
 ### Higher-Study Discovery and Application Workspace
 **Version:** 1.0 (MVP) | **Status:** Draft — Single Source of Truth | **Owner:** Solo Developer / Product Owner
-
 ---
 
 ## Section 1: Executive Summary
