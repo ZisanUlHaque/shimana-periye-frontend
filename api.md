@@ -4,7 +4,7 @@ All routes are prefixed with: `{{BASE_URL}}/api/v1`
 
 ---
 
-## 1. 🌐 Public Routes (No Authentication Required)
+## 1.Public Routes (No Authentication Required)
 
 These endpoints are open to all visitors for registration, authentication, and session handling.
 
