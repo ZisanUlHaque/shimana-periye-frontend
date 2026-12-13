@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState, type ElementType } from "react";
+import Link from "next/link";
 import {
   MapPin,
   GraduationCap,
@@ -271,12 +272,12 @@ export default function CountriesSection() {
                   </div>
                 </div>
 
-                <button
-                  type="button"
+                <Link
+                  href="/scholarships"
                   className="mt-7 inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-emerald-500 to-sky-500 px-6 py-3.5 font-semibold text-white shadow-lg shadow-emerald-200 transition-all hover:shadow-xl hover:shadow-emerald-300 sm:w-auto"
                 >
                   View full {country.name} guide <ArrowRight className="h-4 w-4" />
-                </button>
+                </Link>
               </div>
             </div>
           </div>

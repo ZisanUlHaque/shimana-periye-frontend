@@ -4,6 +4,7 @@ import "./globals.css";
 import { cn } from "@/lib/utils";
 import Providers from "@/providers";
 import { Toaster } from "@/components/ui/toast";
+import { ChatbotWidget } from "@/components/features/ai-chatbot/chatbot-widget";
 
 const roboto = Roboto({ subsets: ["latin"], variable: "--font-sans" });
 
@@ -111,6 +112,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col">
         <Providers>
           {children}
+          <ChatbotWidget />
           <Toaster />
         </Providers>
       </body>
