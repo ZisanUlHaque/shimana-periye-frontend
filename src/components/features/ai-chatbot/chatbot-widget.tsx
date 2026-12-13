@@ -134,14 +134,20 @@ export function ChatbotWidget() {
           setMessages((prev) => [...prev, aiMsg]);
         },
         onError: (err: any) => {
+          const rawMsg = typeof err?.message === "string" ? err.message : "";
+          const isTechnicalUrlError =
+            rawMsg.includes("http") ||
+            rawMsg.includes("[POST]") ||
+            rawMsg.includes("404");
+
           setMessages((prev) => [
             ...prev,
             {
               id: `err-${Date.now()}`,
               role: "model",
-              text:
-                err?.message ||
-                "Sorry, I could not connect to the AI Advisor right now. Please try again in a moment.",
+              text: isTechnicalUrlError || !rawMsg
+                ? "Sorry, the AI Advisor service is temporarily unavailable. Please try again in a moment."
+                : rawMsg,
               createdAt: new Date().toISOString(),
             },
           ]);
